@@ -1,0 +1,5 @@
+node_modules/
+dist/
+public/bg-removal/
+.DS_Store
+npm-debug.log*
